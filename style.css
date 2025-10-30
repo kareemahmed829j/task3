@@ -1,0 +1,249 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+body {
+  background: #f2f6fb;
+  padding: 20px;
+  direction: rtl;
+  text-align: center;
+}
+
+/* ---------- TITLES ---------- */
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.text {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.text h3 {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+/* الغائبين */
+.absentCount {
+  background: #ffe4e4;
+  color: #ff8080;
+}
+
+/* المتفوقين */
+.topStudents {
+  background: #e4ffe7;
+  color: #50b450;
+}
+
+/* ---------- STUDENT CONTAINER ---------- */
+
+.Container {
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  background: white;
+  width: 320px;
+  padding: 18px;
+  border-radius: 15px;
+  margin: 15px;
+  text-align: start;
+  color: #333;
+  box-shadow: 0 0 10px #e4e9f0;
+  border: 1px solid #e3ebf7;
+  transition: 0.2s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+/* student name */
+.name {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.name h3 {
+  font-weight: 700;
+  font-size: 20px;
+  color: #263c7a;
+}
+
+.box div {
+  margin: 7px 0;
+  font-size: 15px;
+}
+
+/* حضور */
+.isPresentTrue {
+  color: #1bac4b;
+  background: #e9ffe9;
+  width: fit-content;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* غياب */
+.isPresentFalse {
+  color: #e14c4c;
+  background: #ffecec;
+  width: fit-content;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.score {
+  font-weight: bold;
+}
+
+/* تقييم فوق 90 */
+.Excellent {
+  margin: 8px 0;
+  background: #eaffdc;
+  border: 1px solid #86d171;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #4a9f3b;
+}
+
+/* يحتاج متابعة */
+.NeedsTracking {
+  margin: 8px 0;
+  background: #ffe8d4;
+  border: 1px solid #ff9d55;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #e36822;
+}
+
+/* طالب جديد */
+.NewStudent {
+  margin: 8px 0;
+  background: #e7f2ff;
+  border: 1px solid #7ab8ff;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #2d7ee7;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media(max-width: 992px){
+  .Container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media(max-width: 576px){
+  .text {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
+.Grades1 {
+  margin: 8px 0;
+  background: rgb(197, 236, 218);
+  border: 1px solid #0faa43;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #15971c;
+}
+.Grades2 {
+  margin: 8px 0;
+  background: rgb(197, 236, 218);
+  border: 1px solid #0faa43;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #15971c;
+}
+.Grades3 {
+  margin: 8px 0;
+  background: rgb(184, 221, 21);
+  border: 1px solid #d1e428;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: #656b0d;
+}
+.Grades4 {
+  margin: 8px 0;
+  background: rgb(253, 233, 195);
+  border: 1px solid orange;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: orange;
+}
+.Grades5 {
+  margin: 8px 0;
+  background: rgb(70, 43, 8);
+  border: 1px solid brown;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: orange;
+}
+.Grades6 {
+  margin: 8px 0;
+  background: rgb(54, 6, 6);
+  border: 1px solid brown;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: rgb(255, 0, 0);
+}
+.Grades7 {
+  margin: 8px 0;
+  background: rgb(53, 20, 20);
+  border: 1px solid brown;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: rgb(214, 157, 157);
+}
+.Grades8 {
+  margin: 8px 0;
+  background: rgb(53, 20, 20);
+  border: 1px solid brown;
+  padding: 8px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  color: rgb(214, 157, 157);
+}
